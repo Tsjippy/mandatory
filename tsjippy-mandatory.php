@@ -7,8 +7,8 @@ namespace TSJIPPY\MANDATORY;
  * Description:          This plugin adds the possibility to make certain posts and pages mandatory. That means people have to mark the content as read. If they do not do so they will be reminded to read it until they do. A "I have read this" button will be automatically added to the e-mail if it is send by mailchimp. Adds one shortcode 'must_read_documents', which displays the pages to be read as links. Use like this <code>[must_read_documents]</code>.
  * Version:              10.8.3
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/mandatory
  * Tested:               7.2
